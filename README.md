@@ -82,24 +82,24 @@ The project uses a synthetically generated air quality dataset designed to simul
 ## System Architecture
 
 ```mermaid
-flowchart TD
-    A[Air Quality Dataset] --> B[Data Preprocessing]
-    B --> C[Exploratory Data Analysis]
-    C --> D[Feature Engineering]
-    D --> E[Chronological Data Splitting]
-    E --> F[Attribute-Specific Data Preparation]
-    F --> G[Linear Regression]
-    F --> H[Decision Tree]
-    F --> I[Random Forest]
-    G --> J[45 Trained Models]
+graph TD
+    A["Air Quality Dataset"] --> B["Data Preprocessing"]
+    B --> C["Exploratory Data Analysis"]
+    C --> D["Feature Engineering"]
+    D --> E["Chronological Data Splitting"]
+    E --> F["Attribute-Specific Data Preparation"]
+    F --> G["Linear Regression"]
+    F --> H["Decision Tree"]
+    F --> I["Random Forest"]
+    G --> J["45 Trained Models"]
     H --> J
     I --> J
-    J --> K[Model Evaluation and Comparison]
-    K --> L[15 Best Performing Models]
-    L --> M[Testing]
-    M --> N[Missing Value Recovery Engine]
-    N --> O[Interactive User Interface]
-    O --> P[Recovered Dataset]
+    J --> K["Model Evaluation and Comparison"]
+    K --> L["15 Best Performing Models"]
+    L --> M["Testing"]
+    M --> N["Missing Value Recovery Engine"]
+    N --> O["Interactive User Interface"]
+    O --> P["Recovered Dataset"]
 ```
 
 ## Methodology
